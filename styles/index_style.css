@@ -495,10 +495,13 @@
         display: none;
     }
     .store-badge-mobile {
-        margin: 0 10px;
+        margin: 0;
     }
     .main-buttons-mobile {
         display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
         margin-top: 30px;
     }
     #phone-div-mobile {
