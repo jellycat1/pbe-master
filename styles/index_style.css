@@ -186,7 +186,7 @@
 .devotional-page-index-inner {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 80px;
+    padding: 80px 80px 80px 80px;
 }
 
 .devotional-section-heading-section {
@@ -264,6 +264,13 @@
     color: var(--light-gray);
     font-size: 14px;
     line-height: 1.4;
+}
+
+.devotional-showcase-img {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 20px;
 }
 
 
@@ -434,12 +441,42 @@
     .devotional-page-index-inner {
         padding: 50px 20px;
     }
+    .features-section-index {
+        padding: 50px 20px;
+    }
     .devotional-section-heading {
         font-size: 28px;
     }
     .devotional-steps {
         grid-template-columns: 1fr;
         margin-top: 30px;
+    }
+
+    
+    .first-section {
+        padding: 30px 20px 50px 20px;
+    }
+
+    .features-section {
+        padding: 50px 20px 80px 20px;
+    }
+    
+    .main-text-item {
+        font-size: 32px;
+    }
+    
+
+    .testimonial-section {
+        padding: 50px 20px 20px 20px;
+    }
+
+    .features-page-index {
+        /* padding: 50px 20px 80px 20px; */
+        padding: 0;
+    }
+
+    .star-section {
+        margin: 50px 40px 80px 40px;
     }
 }
 
@@ -494,33 +531,6 @@
 @media only screen and (max-width: 900px) {
     .testimonial-grid {
         grid-template-columns: 1fr;
-    }
-}
-
-@media only screen and (max-width: 600px) {
-    .first-section {
-        padding: 30px 20px 50px 20px;
-    }
-
-    .features-section {
-        padding: 50px 20px 80px 20px;
-    }
-    
-    .main-text-item {
-        font-size: 32px;
-    }
-    
-
-    .testimonial-section {
-        padding: 50px 20px 20px 20px;
-    }
-
-    .features-page-index {
-        padding: 50px 20px 80px 20px;
-    }
-
-    .star-section {
-        margin: 50px 40px 80px 40px;
     }
 }
 
