@@ -174,22 +174,10 @@
     border: 0;
 }
 
-.divider-icon {
-    display: block;
-    margin: 80px auto 0 auto;
-    width: 32px;
-    height: 32px;
-    padding: 14px;
-    box-sizing: content-box;
-    border-radius: 50%;
-    background-color: var(--red);
-    fill: #fff;
-    box-shadow: 0 6px 16px rgba(255, 71, 87, 0.28);
-
-}
+.divider-icon,
 .divider-icon-group {
     display: block;
-    margin: 0 auto 80px auto;
+    margin: clamp(30px, 7vw, 80px) auto;
     width: 32px;
     height: 32px;
     padding: 14px;
@@ -311,7 +299,9 @@
 } */
 
 .features-section-index {
-    padding: 80px;
+    padding: 0 80px 80px 80px;
+    background-color: #fff;
+    display: flow-root;
 }
 
 .features-section-heading-section {
@@ -376,17 +366,17 @@
 /* Testimonials (index) */
 
 .testimonial-section {
-    padding: 80px;
     background-color: #f7f5f2;
     width: 100vw;
     margin-left: calc(50% - 50vw);
     margin-right: calc(50% - 50vw);
+    display: flow-root;
 }
 
 .testimonial-section-inner {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 20px 80px 80px 80px;
+    padding: 0 80px 80px 80px;
 }
 
 .testimonial-section-heading-section {
@@ -464,10 +454,16 @@
     .devotional-steps {
         grid-template-columns: repeat(2, 1fr);
     }
+    .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media only screen and (max-width: 700px) {
     .features-page-index {
+        grid-template-columns: 1fr;
+    }
+    .testimonial-grid {
         grid-template-columns: 1fr;
     }
 }
@@ -477,7 +473,7 @@
         padding: 50px 20px;
     }
     .features-section-index {
-        padding: 50px 20px;
+        padding: 0 20px 50px 20px;
     }
     .devotional-section-heading {
         font-size: 28px;
@@ -501,8 +497,8 @@
     }
     
 
-    .testimonial-section {
-        padding: 50px 20px 20px 20px;
+    .testimonial-section-inner {
+        padding: 0 20px 50px 20px;
     }
 
     .features-page-index {
@@ -566,13 +562,6 @@
     }
 }
 
-@media only screen and (max-width: 900px) {
-    .testimonial-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-
 @media only screen and (max-width: 470px) {
   .download {
         padding: 0 60px;
@@ -585,8 +574,8 @@
     .features-section {
         padding: 50px 20px 0 20px;
     }
-    .testimonial-section {
-        padding: 20px 20px;
+    .testimonial-section-inner {
+        padding: 30px 16px;
     }
     /* .feature-heading {
         font-size: 22px;
