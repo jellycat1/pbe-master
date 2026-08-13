@@ -174,6 +174,32 @@
     border: 0;
 }
 
+.divider-icon {
+    display: block;
+    margin: 80px auto 0 auto;
+    width: 32px;
+    height: 32px;
+    padding: 14px;
+    box-sizing: content-box;
+    border-radius: 50%;
+    background-color: var(--red);
+    fill: #fff;
+    box-shadow: 0 6px 16px rgba(255, 71, 87, 0.28);
+
+}
+.divider-icon-group {
+    display: block;
+    margin: 0 auto 80px auto;
+    width: 32px;
+    height: 32px;
+    padding: 14px;
+    box-sizing: content-box;
+    border-radius: 50%;
+    background-color: var(--red);
+    fill: #fff;
+    box-shadow: 0 6px 16px rgba(255, 71, 87, 0.28);
+}
+
 /* Devotionals (index) */
 
 .devotional-page-index {
@@ -351,7 +377,16 @@
 
 .testimonial-section {
     padding: 80px;
-    background-color: #fff;
+    background-color: #f7f5f2;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+}
+
+.testimonial-section-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 80px 80px 80px;
 }
 
 .testimonial-section-heading-section {
@@ -372,7 +407,7 @@
 }
 
 .testimonial-card {
-    background-color: #f7f5f2;
+    background-color: #fff;
     border-radius: 12px;
     padding: 24px;
     color: var(--dark-gray);
