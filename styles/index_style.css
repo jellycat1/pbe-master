@@ -48,8 +48,35 @@
     background: white;
 }
 
+.language-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--red);
+    padding: 6px 14px 6px 6px;
+    /* background-color: #fbdada; */
+    border-radius: 999px;
+    margin-bottom: 0;
+}
+
+.language-chip-new {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #fff;
+    background-color: var(--red);
+    padding: 3px 8px;
+    border-radius: 999px;
+}
+
+.language-chip-desktop {
+    margin: 48px 0 0 4px;
+}
+
 .main-buttons {
-    margin-top: 120px;
+    margin-top: 14px;
     padding: 0 4px;
     display: flex;
     align-items: center;
@@ -177,7 +204,7 @@
 .divider-icon,
 .divider-icon-group {
     display: block;
-    margin: clamp(30px, 7vw, 80px) auto;
+    margin: calc(clamp(30px, 7vw, 80px) + 6px) auto clamp(30px, 7vw, 80px) auto;
     width: 32px;
     height: 32px;
     padding: 14px;
@@ -522,7 +549,8 @@
         font-size: 36px;
         text-align: center;
     }
-    .main-buttons {
+    .main-buttons,
+    .language-chip-desktop {
         display: none;
     }
     .store-badge-mobile {
@@ -534,6 +562,9 @@
         align-items: center;
         gap: 12px;
         margin-top: 30px;
+    }
+    .main-buttons-mobile .language-chip {
+        margin-bottom: 14px;
     }
     #phone-div-mobile {
         display: block;
